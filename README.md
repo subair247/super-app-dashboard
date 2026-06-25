@@ -3,7 +3,7 @@
 A production-ready React dashboard application built from scratch featuring multi-page user profile management, state persistence, live API integrations, and robust utility tools.
 
 ## 🚀 Live Demo
-[Insert your live Vercel/Netlify deployment link here]
+[https://super-app-dashboard-eight.vercel.app/]
 
 ## ✨ Key Features Implemented
 - **Dynamic Dashboard Grid:** Completely modular dashboard structure using vanilla HTML/Tailwind styling from scratch.
@@ -22,5 +22,5 @@ A production-ready React dashboard application built from scratch featuring mult
 
 1. **Clone the repository:**
 ```bash
-   git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
-   cd YOUR_REPO_NAME
+   git clone [https://github.com/subair247/super-app-dashboard.git]
+   cd super-app-dashboard
