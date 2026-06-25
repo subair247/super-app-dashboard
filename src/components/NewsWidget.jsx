@@ -1,22 +1,29 @@
 import React, { useEffect, useState } from "react";
-import { fetchTopHeadlines } from "../services/newsApi";
 
 const NewsWidget = () => {
   const [articles, setArticles] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const apiKey = "bf25eca26b5c4df7b499b6c82f656904";
 
   useEffect(() => {
-    fetchTopHeadlines(apiKey)
-      .then((data) => setArticles(data.filter(a => a.urlToImage && a.description)))
-      .catch((err) => console.error(err));
+    setArticles([
+      {
+        title: "Tech Innovation & Web Development Trends Set for 2026",
+        description: "Exploring new modular UI structures, reactive state handling optimizations, and the massive growth of responsive framework application suites globally. Developers prioritize clean architectures.",
+        urlToImage: "https://picsum.photos/800/600"
+      },
+      {
+        title: "The Future of MERN Stack and Cloud Architectures",
+        description: "As cloud hosting options expand, full-stack developers focus heavily on database security, optimized API routing frameworks, and seamless client-side persistence strategies.",
+        urlToImage: "https://picsum.photos/800/601"
+      }
+    ]);
   }, []);
 
   useEffect(() => {
     if (articles.length === 0) return;
     const interval = setInterval(() => {
       setCurrentIndex((prev) => (prev + 1) % articles.length);
-    }, 2000);
+    }, 4000);
     return () => clearInterval(interval);
   }, [articles]);
 
